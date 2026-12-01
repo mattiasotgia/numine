@@ -1,5 +1,5 @@
---- CV_FNAL_10_31_00_01//nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-11-26 12:44:41.202945368 +0100
-+++ CV_CNAF_RicDev//nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-11-25 17:02:02.611127544 +0100
+--- CV_FNAL_10_31_00_01/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-12-01 12:11:51.971909950 +0100
++++ CV_CNAF_RicDev/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-11-25 17:02:02.611127544 +0100
 @@ -1,1401 +1,1255 @@
  # Produced from 'fhicl-dump' using:
  #   Input  : fcl/cv/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.fcl
@@ -59,7 +59,7 @@
           CALOproducer: "caloskimCalorimetryCryoE"
           DoTailFit: false
           G4producer: "largeant"
--         HITproducer: "combineHitsCryoE"
+-         HITproducer: "pandoraCluster3DCryoE"
 +         HITproducer: "cluster3DCryoE"
           HitRawDigitsTickCollectWidth: 200
           IncludeCRTHitTagging: true
@@ -139,7 +139,7 @@
           CALOproducer: "caloskimCalorimetryCryoW"
           DoTailFit: false
           G4producer: "largeant"
--         HITproducer: "combineHitsCryoW"
+-         HITproducer: "pandoraCluster3DCryoW"
 +         HITproducer: "cluster3DCryoW"
           HitRawDigitsTickCollectWidth: 200
           IncludeCRTHitTagging: true
@@ -316,8 +316,8 @@
           CrtHitModuleLabel: "crthit"
           GoodCandidateDistance: 300
           HitLabel: [
--            "combineHitsCryoE",
--            "combineHitsCryoW"
+-            "pandoraCluster3DCryoE",
+-            "pandoraCluster3DCryoW"
 +            "cluster3DCryoE",
 +            "cluster3DCryoW"
           ]

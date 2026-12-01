@@ -91,7 +91,11 @@ physics: {
                "wclsFrameSaver:simdigits3"
             ]
             params: {
+               DBFileName: "tpc_elifetime_data"
+               DBTag: "v3r1"
                SimEnergyDepositLabel: "shifted"
+               YZMapJson: "yzmap_icarus_v3_run2.json"
+               YZScaleMapJson: "yzmap_gain_icarus_v4_run2.json"
                cathode_input_format: "array"
                file_rcresp: "icarus_fnal_rc_tail.json"
                files_fields: "icarus_fnal_fit_ks_P0nom.json.bz2"
@@ -108,18 +112,18 @@ physics: {
                DL: 4e-9
                DT: 8.8e-9
                coh_noise_scale: 1
-               gain0: 1.705212e1
-               gain1: 1.26181926e1
-               gain2: 1.30261362e1
+               gain0: 1.80839e1
+               gain1: 1.22379e1
+               gain2: 1.38819e1
                int_noise_scale: 1
                lifetime: 3000
                overlay_drifter: false
                shaping0: 1.3
                shaping1: 1.45
                shaping2: 1.3
-               time_offset_u: 0
-               time_offset_v: 0
-               time_offset_y: 0
+               time_offset_u: 2.53
+               time_offset_v: 2.41
+               time_offset_y: 2.53
             }
             tool_type: "WCLS"
          }

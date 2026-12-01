@@ -1,0 +1,10 @@
+; All the fcl/cv/ used for Ric's stuff
+fcl/cv/nuedis_cafmakerjob_icarus_detsim2d_systtools_and_fluxwgt_noyzsim_NuGraphReco.fcl
+fcl/cv/nuedis_cafmakerjob_icarus_detsim2d_systtools_and_fluxwgt_noyzsim_NuGraphReco_HitsInCAFs.fcl
+fcl/cv/nuedis_detsim_2d_icarus_refactored_shifted.fcl
+fcl/cv/nuedis_filter_gen.fcl
+fcl/cv/nuedis_g4_step1.fcl
+fcl/cv/nuedis_g4_step2.fcl
+fcl/cv/nuedis_gen.fcl
+fcl/cv/nuedis_stage0_run2_icarus_noyzsim_mc.fcl
+fcl/cv/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.fcl
