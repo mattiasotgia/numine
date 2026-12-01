@@ -3333,8 +3333,8 @@ physics: {
             DeltaPeakTimeSig: 1.75
             EnableMonitoring: true
             HitFinderTagVec: [
-               "gaushit2dTPCEW",
-               "gaushit2dTPCEE"
+               "gaushit1dTPCEW",
+               "gaushit1dTPCEE"
             ]
             HitWidthScaleFactor: 3
             LongHitsStretchFactor: 1.5
@@ -3467,8 +3467,8 @@ physics: {
             DeltaPeakTimeSig: 1.75
             EnableMonitoring: true
             HitFinderTagVec: [
-               "gaushit2dTPCWW",
-               "gaushit2dTPCWE"
+               "gaushit1dTPCWW",
+               "gaushit1dTPCWE"
             ]
             HitWidthScaleFactor: 3
             LongHitsStretchFactor: 1.5
@@ -3879,7 +3879,8 @@ physics: {
       "caloskimCalorimetryCryoE",
       "caloskimCalorimetryCryoW",
       "mcassociationsGausCryoE",
-      "mcassociationsGausCryoW"
+      "mcassociationsGausCryoW",
+      "mcreco"
    ]
    stream1: [
       "out1"

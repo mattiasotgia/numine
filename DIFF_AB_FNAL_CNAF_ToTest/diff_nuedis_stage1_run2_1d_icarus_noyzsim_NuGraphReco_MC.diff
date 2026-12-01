@@ -1,4 +1,4 @@
---- CV_FNAL_10_31_00_01/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-12-01 12:11:51.971909950 +0100
+--- CV_FNAL_10_31_00_01/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-12-01 12:18:24.614643694 +0100
 +++ CV_CNAF_RicDev/nuedis_stage1_run2_1d_icarus_noyzsim_NuGraphReco_MC.dump	2026-11-25 17:02:02.611127544 +0100
 @@ -1,1401 +1,1255 @@
  # Produced from 'fhicl-dump' using:
@@ -3009,8 +3009,8 @@
 -            DeltaPeakTimeSig: 1.75
 -            EnableMonitoring: true
 -            HitFinderTagVec: [
--               "gaushit2dTPCEW",
--               "gaushit2dTPCEE"
+-               "gaushit1dTPCEW",
+-               "gaushit1dTPCEE"
 -            ]
 -            HitWidthScaleFactor: 3
 -            LongHitsStretchFactor: 1.5
@@ -3143,8 +3143,8 @@
 -            DeltaPeakTimeSig: 1.75
 -            EnableMonitoring: true
 -            HitFinderTagVec: [
--               "gaushit2dTPCWW",
--               "gaushit2dTPCWE"
+-               "gaushit1dTPCWW",
+-               "gaushit1dTPCWE"
 -            ]
 -            HitWidthScaleFactor: 3
 -            LongHitsStretchFactor: 1.5
@@ -3400,7 +3400,7 @@
           seedFromPF: false
           showerFromPF: false
           spacePointsFromTrajP: true
-@@ -3722,293 +2950,291 @@
+@@ -3722,294 +2950,291 @@
           trackInputTag: "pandoraTrackGausCryoW"
           trackMaker: {
              fitter: {
@@ -3563,7 +3563,9 @@
        "caloskimCalorimetryCryoE",
        "caloskimCalorimetryCryoW",
        "mcassociationsGausCryoE",
-       "mcassociationsGausCryoW"
+-      "mcassociationsGausCryoW",
+-      "mcreco"
++      "mcassociationsGausCryoW"
     ]
     stream1: [
        "out1"

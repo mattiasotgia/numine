@@ -1,4 +1,4 @@
---- CV_FNAL_10_31_00_01/nuedis_detsim_2d_icarus_refactored_shifted.dump	2026-12-01 12:11:50.311431931 +0100
+--- CV_FNAL_10_31_00_01/nuedis_detsim_2d_icarus_refactored_shifted.dump	2026-12-01 12:18:23.050996416 +0100
 +++ CV_CNAF_RicDev/nuedis_detsim_2d_icarus_refactored_shifted.dump	2026-11-25 17:02:01.229293310 +0100
 @@ -1,353 +1,289 @@
  # Produced from 'fhicl-dump' using:
